@@ -1,0 +1,364 @@
+{
+  "units": "mm",
+  "axes": "设计尺寸 X 顾客正视向右，制造 CAD 导出 X 取反（背视向右）；Y 从桌面向上；Z 由正脸向后；正面中央下缘为原点",
+  "source": "measured: PCB 36 x 36 x 1.2, populated 4.5, speaker 34 x 13 x 7, battery 31 x 19 x 4, caliper_mm. Contacts, head styles, body projections and z positions assumed.",
+  "width": 80,
+  "body_height": 70,
+  "depth": 44,
+  "corner": 15,
+  "wall": 2.4,
+  "split": 30,
+  "joint_gap": 0.25,
+  "ear_x": 26.5,
+  "ear_y": 64,
+  "ear_radius": 12,
+  "ear_depth": 14,
+  "mouth_radius": 20.5,
+  "mouth_y": 24.5,
+  "hole_radius": 0.87,
+  "holes_rings": [
+    [
+      3.3,
+      7
+    ],
+    [
+      6.8,
+      13
+    ],
+    [
+      10.3,
+      19
+    ],
+    [
+      13.8,
+      25
+    ],
+    [
+      16.8,
+      30
+    ]
+  ],
+  "pcb": {
+    "cx": 13.8,
+    "bottom": 28.5,
+    "z": 26,
+    "w": 36,
+    "h": 36,
+    "t": 1.2,
+    "hole_r": 0.9,
+    "holes": [
+      [
+        0.18333333333333332,
+        0.9249999999999999
+      ],
+      [
+        0.9222222222222223,
+        0.9249999999999999
+      ]
+    ],
+    "key_y_fraction": 0.7888888888888889,
+    "power_y_fraction": 0.24305555555555555,
+    "switch_z": 24.35,
+    "usb_w": 9.6,
+    "datum_note": "Seat left edge of PCB against the fixed stop before securing. PCB hole and switch dimensions per caliper_mm.",
+    "rear_note": "实物视频12s可见上沿四个焊点、USB锚脚及背面露铜，实际突出待核。",
+    "stop_gap": 0.12,
+    "usb_overhang": 3.5,
+    "socket_size": [
+      8.8,
+      6
+    ],
+    "speaker_center_from_left": 6.6,
+    "battery_center_from_left": 31.0,
+    "connector_overhang": 0.3,
+    "plug_width": 5.8,
+    "plug_depth": 3.4,
+    "plug_height": 2.9,
+    "connector_source": "Assumed envelopes based on R0.5/inputs/board-product.png and board.png corrected to measured 36 mm edges. Z thickness assumed.",
+    "populated_total": 4.5,
+    "back_protrusion": 0.2,
+    "thickness_note": "measured 1.2 mm FR4 / 4.5 mm populated total. Nominal rear .2 mm and front 3.1 mm split assumed. Test front 3.3 mm and separate 1.4 mm solder keepouts independently.",
+    "key_projection": 1.0,
+    "key_height": 1.2,
+    "left_datum": 0.0,
+    "guide_x": 0.075,
+    "register_low": 48.25,
+    "register_high": 62.25,
+    "edge_stations": [
+      [
+        29.65,
+        31.7
+      ],
+      [
+        61.75,
+        63.5
+      ]
+    ],
+    "lower_end_gap": 0.17
+  },
+  "speaker": {
+    "B40": [
+      40,
+      12
+    ],
+    "B36": [
+      36,
+      12
+    ],
+    "center_y": 25.3,
+    "seat_z": 6.3,
+    "radial_gap": 0.4,
+    "axial_gap": 0.3,
+    "mount_x": 25,
+    "hole_r": 1.25,
+    "A3413": [
+      34,
+      13,
+      7
+    ],
+    "a_ear_mount": {
+      "source": "measured D1 clear 28.8 D2 2.5. Assume symmetric, model open ends for retention test. Web and head clearance assumed.",
+      "hole_centers": [
+        -15.65,
+        15.65
+      ],
+      "hole_radius": 1.25,
+      "recess_r": 2.05,
+      "web": 1.8,
+      "bridge_thickness": 2.8,
+      "pilot_d": 1.68,
+      "ear_screw_diameter": 2,
+      "ear_screw_length": 4,
+      "head_d": 3.5,
+      "common_screw_length": 6,
+      "groove_from_non_wire_end": 22,
+      "groove_provenance": "沿长轴从非出线端到槽中心的暂定参考，位置由用户口述约22。视频未能标定其宽、深及所在面，按整包络检查，不在本体挖去假定体积。",
+      "lift": 5.8,
+      "frame_recess_d": 4.7,
+      "orientation": "Photo 2: front grille, black module with recessed screw-head face toward grille, then white bridge. Sound face inferred, not acoustically verified."
+    }
+  },
+  "key": {
+    "radius": 3.6,
+    "flange": 5.5,
+    "slide_gap": 0.22,
+    "rest_gap": 0.2,
+    "switch_stroke": 0.3,
+    "travel": 0.61,
+    "load_offset": 0,
+    "protrusion": 1.2,
+    "pin_radius": 0.9,
+    "beam": {
+      "preload": 0.5,
+      "width": 1.3,
+      "thickness": 1.4,
+      "pitch": 7.1,
+      "nose": 0.73,
+      "root_ramp": 1.25,
+      "modulus_cases_MPa": [
+        800,
+        1400,
+        2000
+      ]
+    },
+    "note": "Primary central travel stop plus twin tilt stops, all fixed to the front. Actual maximum switch travel unknown.",
+    "shoulder_x": 35.4,
+    "shoulder_t": 1.4,
+    "depth": 8.4,
+    "taper": 1.36,
+    "stop_band": [
+      1.25,
+      1.99
+    ],
+    "wing_relief": 0.085,
+    "mid_width": 1.24,
+    "wing_z": 3.25
+  },
+  "screw": {
+    "pilot_radius": 0.84,
+    "clear_radius": 1.2,
+    "boss_radius": 3,
+    "lid_positions": [
+      [
+        -30,
+        12
+      ],
+      [
+        31,
+        12
+      ],
+      [
+        -30,
+        55
+      ]
+    ],
+    "board_washer_od": 3.2,
+    "board_washer_id": 1.6,
+    "board_washer_t": 0.5,
+    "board_length": 6,
+    "board_shank": 1.4,
+    "board_pilot": 1.15,
+    "board_head": 2.8
+  },
+  "usb": {
+    "panel_x": 13.8,
+    "panel_y": 9.5,
+    "flange": [
+      20.07,
+      6.82
+    ],
+    "port": [
+      8.85,
+      3.08
+    ],
+    "plug": [
+      8.18,
+      2.43
+    ],
+    "pitch": 16.13,
+    "diameter": 2.44,
+    "panel_depth": 2.2,
+    "flange_clearance": 0.25,
+    "window": [
+      11.5,
+      5.3
+    ],
+    "male_reach": 5.6,
+    "male_boot": [
+      9.6,
+      4.2,
+      10
+    ],
+    "wire_radius": 1.05,
+    "bend": 4.5,
+    "loop_x": -15,
+    "open_stroke": 24,
+    "male_unplug": 6.2,
+    "outer_grip": [
+      11,
+      6,
+      14
+    ],
+    "reference": "USB-C / PANEL_OBSERVED_20261127_annotated.json. Front faces measured on library specimens only. Pitch/diameter derived. A02/A04 match, 2.2 recess, solder, tail, mating depth and cable are provisional.",
+    "initial_y": 4.5,
+    "return_y": 6.3
+  },
+  "materials": "PETG donor；P1S / 0.4 / textured PEI / 0.2 mm",
+  "merchant": "商家标称原配 8 Ω 2 W、1.25 mm 电池座；库存件电气、尺寸与插头待确认。",
+  "battery": {
+    "provenance": "用户实测 31 × 19 × 4。主装配按整个包覆长 31 mm 建模；4.5 mm 保护端长度暂估，并计入 31 mm。仓口按保护端另计的硬件保留尺寸，短包装可拆限位垫。",
+    "cell_whd": [
+      19,
+      31,
+      4
+    ],
+    "pouch_center_x": -13.65,
+    "pouch_bottom_y": 11,
+    "protection_whd": [
+      18,
+      4.5,
+      4
+    ],
+    "base_z": 28.15,
+    "floor": 1.4,
+    "liner": 1.4,
+    "gap_xy": 0.85,
+    "gap_back": 1.8,
+    "wall": 1.6,
+    "cover": 1.4,
+    "screw_points": [
+      [
+        -30.4,
+        20.3
+      ],
+      [
+        -9,
+        52
+      ]
+    ],
+    "wire_radius": 0.9,
+    "lead_turn_r": 4.5,
+    "route_slack": 0.56,
+    "screw_length": 6,
+    "pouch_includes_protection": true,
+    "alt_thickness": 6,
+    "alt_liner": 0.4,
+    "alt_note": "602030 只取自实物标签。6 mm 为包络复核值，不替代用户 4 mm 实测值。",
+    "ear_thickness": 2.6,
+    "keeper_posts": [
+      [
+        -28.2,
+        39
+      ],
+      [
+        1.2,
+        16.5
+      ]
+    ],
+    "keeper_pilot_depth": 5.8,
+    "keeper_pillar_r": 2.95
+  },
+  "power": {
+    "throw": 1.2,
+    "lug_y": 2.7,
+    "lug_z": 1.7,
+    "fork_gap": 0.28,
+    "fitted_slider": {
+      "sample": 6,
+      "slot_width": 1.75,
+      "slot_offset_y": 0.30,
+      "entry_depth": 1.2,
+      "working_tip_width_assumed": 1.5,
+      "evidence": "User selected trial 6, original reach, six rear dots. B2 remains the caliper record. The working tip width is the trial assumption."
+    },
+    "limit": 1.28,
+    "stickout": 1.65,
+    "thumb_height": 6.2,
+    "width_z": 5.6,
+    "guide_gap": 0.24,
+    "load_shift": 0,
+    "datum": "measured 8.15 to 9.35 from PCB bottom. Assumed housing flush with FR4 side, check physically.",
+    "projection": 0.7,
+    "tip_offset": 0.39,
+    "guide_inward": 0.1,
+    "base_stickout": 0,
+    "evidence": "0.31 reach, .10 inward float. Fixed case projection is not measured."
+  },
+  "mic": {
+    "from_left": 1.55,
+    "from_top": 1.75,
+    "package_height": 1.5,
+    "face_gap": 0.3,
+    "turn_length": 2.5,
+    "bore_diameter": 2.0,
+    "wall": 1.25,
+    "source": "assumed / board-product.png and frame-0.2s.png. Assumes a component-side inlet. Package height, seal and acoustic performance unverified."
+  },
+  "caliper_mm": {
+    "A1": 29,
+    "A2": 1.2,
+    "A3_free": 37,
+    "A3_click": 36.7,
+    "B1_up": 10.7,
+    "B1_down": 9.5,
+    "B2": 2.7,
+    "B3": 36.7,
+    "C1": 24.8,
+    "C2": 1.8,
+    "C3": 5.7,
+    "C4": 1.8,
+    "D1": 28.8,
+    "D2": 2.5,
+    "reference": "measured / caliper guide. C1 and D1 nearest edges, exclude both holes. C3 C4 nearest walls. A1 and B1 from FR4 lower edge to upper edge of moving tip."
+  },
+  "rear_mark": {
+    "text": "i2kai.com",
+    "font": "/System/Library/Fonts/Supplemental/Arial Rounded Bold.ttf",
+    "em": 7.5,
+    "letter_gap": 0.82,
+    "dot_lift": 0.32,
+    "x": 0,
+    "y": 22,
+    "depth": 0.6
+  }
+}

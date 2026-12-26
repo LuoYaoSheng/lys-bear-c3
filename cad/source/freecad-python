@@ -1,0 +1,3 @@
+#!/bin/sh
+export PYTHONPATH="/Applications/FreeCAD.app/Contents/Resources/lib${PYTHONPATH:+:$PYTHONPATH}"
+exec /Applications/FreeCAD.app/Contents/Resources/bin/python "$@"
